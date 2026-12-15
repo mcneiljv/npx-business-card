@@ -1,6 +1,6 @@
-# Jamie McNeil's npm Business Card
+# npx Business Card
 
-A colorful, terminal-based business card for Jamie McNeil, built with Node.js and distributed through npm. Run one command to display professional contact information, current work details, and links to Jamie's web presence.
+A colorful, terminal-based business card, built with Node.js and distributed through npm. Run one command to display professional contact information, current work details, and links to Jamie's web presence.
 
 ## Preview
 
