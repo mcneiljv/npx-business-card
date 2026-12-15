@@ -1,6 +1,6 @@
 # npx Business Card
 
-A colorful, terminal-based business card built with Node.js and distributed through npm. Run one command to display professional contact information, current work details, and links to my web presence.
+A colorful, terminal-based business card built with Node.js and distributed through npm. Run one command to display my professional contact information, current work details, and links to my web presence.
 
 ## Preview
 
