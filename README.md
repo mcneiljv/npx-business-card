@@ -1,6 +1,6 @@
 # npx Business Card
 
-A colorful, terminal-based business card, built with Node.js and distributed through npm. Run one command to display professional contact information, current work details, and links to Jamie's web presence.
+A colorful, terminal-based business card built with Node.js and distributed through npm. Run one command to display professional contact information, current work details, and links to my web presence.
 
 ## Preview
 
@@ -14,7 +14,7 @@ Node.js and npm include `npx` by default. No package installation or repository 
 npx jamiemcneil
 ```
 
-The command prints an interactive terminal card with Jamie's role, GitHub profile, LinkedIn profile, website, and this package's npx command.
+The command prints an interactive terminal card with my role, GitHub profile, LinkedIn profile, website, and this package's npx command.
 
 ### JSON output
 
